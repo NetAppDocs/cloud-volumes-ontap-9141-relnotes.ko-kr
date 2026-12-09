@@ -811,4 +811,6 @@ HA 쌍: ^1^의 노드에서 18개</block>
   <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Cloud Volumes ONTAP 시스템의 경우 Console에서 이 핫픽스로 업그레이드하라는 메시지가 표시될 수 있습니다. 하지만 이 핫픽스는 Console 에이전트 버전이 4.12.0 이상인 경우에만 지원됩니다. Console 에이전트 버전이 4.12.0 이전인 경우 해당 메시지를 무시하십시오.</block>
   <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console 에이전트 4.12.0</block>
   <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
+  <block id="6401f689d427fa82e378a07ad47a6593" category="section-title">9.14.1 P18HF2 (2026년 12월 7일)</block>
+  <block id="05ac41b1c51982b58a479e8b23b94ccd" category="paragraph">이제 모든 클라우드 제공업체의 Cloud Volumes ONTAP에서 9.14.1 P18HF2 패치를 사용할 수 있습니다. 이 패치는 9.14.1용 ONTAP 핫픽스와 호환됩니다.</block>
 </blocks>
